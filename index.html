@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>css & html</title>
+    <link
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+  </head>
+  <body>
+    <header class="main-header">
+      <nav class="navbar container">
+        <a href="#" class="logo"> ستایش <span>پروگرمر</span></a>
+        <ul class="nav-links">
+          <li><a href="#hero">خانه</a></li>
+          <li><a href="#flex-cards">کارت ها</a></li>
+          <li><a href="#gallery"> گرید </a></li>
+          <li><a href="#profile">پروفایل </a></li>
+          <li><a href="#contact">تماس</a></li>
+        </ul>
+        <button class="btn btn-primary nav-btn">ورود  <span class="hide-mobile">ثبت‌نام /</span></button>
+      </nav>
+    </header>
+    <section id="hero" class="hero-section">
+      <div class="hero-content container">
+        <span class="badge" dir="rtl">پروژه تمرینی کارآموزی CSS & HTML</span>
+        <h1>(Responsive) کامپوننت‌های واکنش‌گرا</h1>
+        <p dir="rtl">
+          طراحی ریسپانسیو برای موبایل ، تبلت و دسکتاپ ، استفاده از hover , grid
+          , flex box
+        </p>
+        <div class="hero-actions">
+          <a href="#flex-cards" class="btn btn-primary">شروع بررسی</a>
+          <a href="#pricing" class="btn btn-outline">مشاهده تعرفه‌ها</a>
+        </div>
+      </div>
+    </section>
+    <section id="flex-cards" class="section container">
+      <div class="section-title">
+        <h2>CSSکامپوننت‌های Flexbox نمونه کارت‌های تعاملی</h2>
+        <p dir="rtl">کارت‌های واکنش‌گرا هنگام Hover</p>
+      </div>
+
+      <div class="flex-container">
+        <div class="card hover-card">
+          <div class="card-icon">⚡</div>
+          <h3>سرعت و عملکرد</h3>
+          <p>
+            استفاده از ساختارهای استاندارد CSS برای دستیابی به بالاترین پرفورمنس
+            در لود صفحه.
+          </p>
+          <button class="btn btn-primary card-btn">بیشتر بخوانید</button>
+        </div>
+
+        <div class="card hover-card">
+          <div class="card-icon">🎨</div>
+          <h3>طراحی مدرن</h3>
+          <p>
+            ترکیب رنگ‌های متناسب، تایپوگرافی چشم‌نواز و افکت‌های هاور نرم و
+            کاربرپسند.
+          </p>
+          <button class="btn btn-primary card-btn">بیشتر بخوانید</button>
+        </div>
+
+        <div class="card hover-card">
+          <div class="card-icon">📱</div>
+          <h3>کاملاً واکنش‌گرا</h3>
+          <p>
+            سازگاری ۱۰۰٪ با انواع نمایشگرها: دسکتاپ، تبلت و موبایل‌های هوشمند.
+          </p>
+          <button class="btn btn-primary card-btn">بیشتر بخوانید</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section container">
+      <div class="section-title">
+        <h2 dir="rtl">گالری تصاویر (CSS Grid)</h2>
+        <p> چیدمان انعطاف‌پذیر با شبکه‌بندی  گرید</p>
+      </div>
+
+      <div class="grid-gallery">
+        <div class="gallery-item item-large">
+          <img src="https://picsum.photos/600/400?random=1" alt="نمونه کار ۱" />
+          <div class="overlay">پروژه شاخص</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://picsum.photos/400/300?random=2" alt="نمونه کار ۲" />
+          <div class="overlay">رابط کاربری</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://picsum.photos/400/300?random=3" alt="نمونه کار ۳" />
+          <div class="overlay">توسعه وب</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://picsum.photos/400/300?random=4" alt="نمونه کار ۴" />
+          <div class="overlay"> وب اپلیکیشن </div>
+        </div>
+        <div class="gallery-item item-wide">
+          <img src="https://picsum.photos/600/300?random=5" alt="نمونه کار ۵" />
+          <div class="overlay">برندینگ و گرافیک</div>
+        </div>
+        <div class="gallery-item item-tall">
+          <img src="https://picsum.photos/600/300?random=6" alt="نمونه کار 6" />
+          <div class="overlay"> تجربه کاربر </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section container">
+      <div class="section-title">
+        <h2>کارت های فروش</h2>
+        <p>تعرفه‌های سه‌گانه متناسب با نیاز </p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>پایه</h3>
+            <div class="price">۱۹۹,۰۰۰ <span>تومان / ماهانه</span></div>
+          </div>
+          <ul class="pricing-features">
+            <li>✓ ۵ پروژه فعال</li>
+            <li>✓ پشتیبانی تیکتی</li>
+            <li>✓ دسترسی به کدهای پایه</li>
+            <li class="disabled">✕ مشاوره اختصاصی</li>
+          </ul>
+          <button class="btn btn-outline">انتخاب پلن</button>
+        </div>
+
+        <div class="pricing-card featured">
+          <div class="popular-tag">محبوب‌ترین</div>
+          <div class="pricing-header">
+            <h3>حرفه‌ای</h3>
+            <div class="price">۴۹۹,۰۰۰ <span>تومان / ماهانه</span></div>
+          </div>
+          <ul class="pricing-features">
+            <li>✓ پروژه‌های نامحدود</li>
+            <li>✓ پشتیبانی ۲۴/۷</li>
+            <li>✓ سورس‌کدهای اختصاصی</li>
+            <li>✓ مشاوره فنی هفتگی</li>
+          </ul>
+          <button class="btn btn-primary">شروع کنید</button>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>سازمانی</h3>
+            <div class="price">۹۹۰,۰۰۰ <span>تومان / ماهانه</span></div>
+          </div>
+          <ul class="pricing-features">
+            <li>✓ تمام امکانات حرفه‌ای</li>
+            <li>✓ زیرساخت اختصاصی</li>
+            <li>✓ آموزش تیم فنی</li>
+            <li>✓ قرارداد رسمی و SLA</li>
+          </ul>
+          <button class="btn btn-outline">تماس با فروش</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="profile" class="section container">
+      <div class="profile-and-form">
+        <div class="profile-card">
+          <div class="profile-banner"></div>
+          <div class="profile-body">
+            <div class="profile-avatar">
+              <img
+                src="./picture/-5800966259897126070_121.jpg"
+                alt="عکس پروفایل ستایش"
+              />
+            </div>
+            <h3>ستایش</h3>
+            <span class="profile-role">فرانت اند دولوپر  & دانشجو </span>
+            <p class="profile-bio" dir="rtl">
+              علاقه‌مند به ساخت رابط‌های کاربری تمیز، تعاملی و کاربرپسند با
+              HTML، CSS و جاوااسکریپت.
+            </p>
+            <div class="profile-stats">
+              <div><strong>۲۴</strong><span>پروژه</span></div>
+              <div><strong>۱.۲k</strong><span>دنبال‌کننده</span></div>
+              <div><strong>۹۸٪</strong><span>رضایت</span></div>
+            </div>
+            <button class="btn btn-primary full-width">ارسال پیام</button>
+          </div>
+        </div>
+
+        <div id="contact" class="form-container">
+          <h3>فرم تماس و ثبت درخواست</h3>
+          <p>فرم دوسطحی با چیدمان ۲ ستونه در دسکتاپ و تک‌ستونه در موبایل</p>
+
+          <form class="two-column-form">
+            <div class="form-group">
+              <label for="fname">نام</label>
+              <input
+              dir="rtl"
+                type="text"
+                id="fname"
+                placeholder="کریم"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="lname">نام خانوادگی</label>
+              <input
+              dir="rtl"
+                type="text"
+                id="lname"
+                placeholder="کریم پور"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">ایمیل</label>
+              <input
+              dir="rtl"
+                type="email"
+                id="email"
+                placeholder="karim@gmail.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="phone">شماره تماس</label>
+              <input dir="rtl" type="tel" id="phone" placeholder="۰۹۱۲۳۴۵۶۷۸۹" />
+            </div>
+            <div class="form-group full-col">
+              <label for="subject">موضوع پیام</label>
+              <input dir="rtl" type="text" id="subject" placeholder="عنوان درخواست..." />
+            </div>
+            <div class="form-group full-col">
+              <label for="message">متن پیام</label>
+              <textarea
+              dir="rtl"
+                id="message"
+                rows="4"
+                placeholder="توضیحات کامل درخواست خود را بنویسید..."
+              ></textarea>
+            </div>
+            <div class="form-group full-col">
+              <button type="submit" class="btn btn-primary">ارسال پیام</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section class="section container">
+      <div class="section-title">
+        <h2>لایه‌بندی سایدبار و داشبورد</h2>
+        <p dir="rtl">چیدمان سایدبار و محتوای اصلی به کمک Grid/Flexbox</p>
+      </div>
+
+      <div class="layout-wrapper">
+        <aside class="sidebar">
+          <h4>منوی دسترسی</h4>
+          <ul>
+            <li class="active"><a href="#">📊 پیشخوان</a></li>
+            <li><a href="#">📩 اعلان‌ها</a></li>
+            <li><a href="#">🚪 خروج</a></li>
+          </ul>
+        </aside>
+
+        <main class="main-content">
+          <div class="content-box">
+            <h3>داشبورد یادگیری و تسک‌های روزانه</h3>
+            <p>
+              این بخش یک نمونه از ساختار استاندارد داشبوردهاست که سایدبار در
+              دسکتاپ کنار صفحه قرار می‌گیرد و در تبلت و موبایل به صورت شناور یا
+              عمودی چیده می‌شود.
+            </p>
+            <div class="demo-metric-cards">
+              <div class="metric">
+                تسک‌های تکمیل‌شده: <strong>۸ از ۱۰</strong>
+              </div>
+              <div class="metric">پیشرفت امروز: <strong>۸۵٪</strong></div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </section>
+    <footer class="main-footer">
+      <div class="container footer-grid">
+        <div class="footer-col" dir="rtl">
+          <a href="#" class="logo">ستایش<span>پروگرمر</span></a>
+          <p>
+            پروژه تمرینی طراحی و توسعه وب فرانت‌اند. ساخت پروژه‌های مدرن و
+            استاندارد وب.
+          </p>
+        </div>
+        <div dir="rtl" class="footer-col">
+          <h4>لینک‌های سریع</h4>
+          <ul>
+            <li><a href="#hero">صفحه اصلی</a></li>
+            <li><a href="#gallery">نمونه‌کارها</a></li>
+            <li><a href="#pricing">تعرفه‌ها</a></li>
+            <li><a href="#contact">فرم تماس</a></li>
+          </ul>
+        </div>
+        <div dir="rtl" class="footer-col">
+          <h4>مهارت‌ها</h4>
+          <ul>
+            <li><a href="#">HTML5 استاندارد</a></li>
+            <li><a href="#">CSS3 Flexbox & Grid</a></li>
+            <li><a href="#">طراحی واکنش‌گرا</a></li>
+            <li><a href="#">انیمیشن و Hover</a></li>
+          </ul>
+        </div>
+        <div dir="rtl" class="footer-col">
+          <h4>ارتباط با من</h4>
+          <p>ایمیل: setayeshk656@gmain.com</p>
+          <p>موقعیت: ایران، تهران</p>
+          <div class="social-links">
+            <span>🌐</span> <span>📱</span> <span>💻</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>©طراحی شده توسط ستایش</p>
+      </div>
+    </footer>
+  </body>
+</html>
